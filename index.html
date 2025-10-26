@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rachata Saphumuang - AI Engineer</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <nav class="bg-white shadow-md p-4 sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto flex justify-between items-center">
+            <div class="text-lg font-bold text-blue-700">Rachata S.</div>
+            
+            <div class="md:hidden">
+                <button id="menu-toggle" class="text-gray-700 focus:outline-none">
+                    <i class="fas fa-bars fa-lg"></i>
+                </button>
+            </div>
+            
+            <div class="hidden md:flex space-x-6">
+                <a href="#about" class="text-gray-600 font-medium hover:text-blue-600 transition-colors duration-200">About Me</a>
+                <a href="#experience" class="text-gray-600 font-medium hover:text-blue-600 transition-colors duration-200">Experience</a>
+                <a href="#project" class="text-gray-600 font-medium hover:text-blue-600 transition-colors duration-200">Project</a>
+                <a href="#expertise" class="text-gray-600 font-medium hover:text-blue-600 transition-colors duration-200">Expertise</a>
+                <a href="#education" class="text-gray-600 font-medium hover:text-blue-600 transition-colors duration-200">Education</a>
+                <a href="#contact" class="text-gray-600 font-medium hover:text-blue-600 transition-colors duration-200">Contact</a>
+            </div>
+        </div>
+        
+        <div id="mobile-menu" class="hidden md:hidden mt-4 space-y-2">
+            <a href="#about" class="block text-gray-700 font-medium px-4 py-2 rounded-md hover:bg-gray-100 transition-colors duration-200">About Me</a>
+            <a href="#experience" class="block text-gray-700 font-medium px-4 py-2 rounded-md hover:bg-gray-100 transition-colors duration-200">Experience</a>
+            <a href="#project" class="block text-gray-700 font-medium px-4 py-2 rounded-md hover:bg-gray-100 transition-colors duration-200">Project</a>
+            <a href="#expertise" class="block text-gray-700 font-medium px-4 py-2 rounded-md hover:bg-gray-100 transition-colors duration-200">Expertise</a>
+            <a href="#education" class="block text-gray-700 font-medium px-4 py-2 rounded-md hover:bg-gray-100 transition-colors duration-200">Education</a>
+            <a href="#contact" class="block text-gray-700 font-medium px-4 py-2 rounded-md hover:bg-gray-100 transition-colors duration-200">Contact</a>
+        </div>
+    </nav>
+
+    <div class="max-w-4xl mx-auto p-6 md:p-10 my-10 bg-white shadow-lg rounded-lg">
+
+        <header class="flex flex-col md:flex-row items-center md:items-start border-b pb-6 border-gray-200 mb-8">
+            
+            <div class="profile-picture-container flex-shrink-0 mb-6 md:mb-0 md:mr-6">
+                <img src="image.png" alt="Profile Picture of Rachata Saphumuang" class="profile-picture">
+            </div>
+
+            <div class="text-center md:text-left flex-grow">
+                <h1 class="text-4xl font-bold text-blue-800 uppercase tracking-wide">RACHATA SAPHUMUANG</h1>
+                
+                <em class="text-xl font-semibold text-gray-600 mt-1 block">
+                    Computer Engineering and Artificial Intelligence
+                </em>
+                
+                <a href="http://pim.ac.th" target="_blank" class="text-lg text-blue-600 hover:underline contact-link">
+                    Panyapiwat Institute Management
+                </a>
+            </div>
+        </header>
+
+        <main class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <div class="md:col-span-1 space-y-8">
+                
+                <section id="contact">
+                    <h3 class="text-2xl font-bold text-blue-700 border-b-2 border-blue-200 pb-2 mb-4">CONTACT</h3>
+                    <ol class="list-decimal list-inside space-y-2 text-gray-700">
+                        <li class="flex items-start">
+                            <i class="fas fa-envelope w-4 text-center text-blue-700 mr-2 mt-1"></i>
+                            <span>rachata.sap [at] pim.ac.th</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone w-4 text-center text-blue-700 mr-2"></i>
+                            (+66) XX-XXX-XXXX
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt w-4 text-center text-blue-700 mr-2 mt-1"></i> 
+                            <span>Pakkret, Nonthaburi, Thailand</span>
+                        </li>
+                    </ol>
+                </section>
+
+                <section id="expertise">
+                    <h3 class="text-2xl font-bold text-blue-700 border-b-2 border-blue-200 pb-2 mb-4">EXPERTISE (SKILLS)</h3>
+                    
+                    <div class="mb-4">
+                        <h5 class="text-lg font-semibold mb-2">Programming Languages</h5>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">Python</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">Java</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">C</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">C++</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">SQL</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h5 class="text-lg font-semibold mb-2">AI/ML Frameworks</h5>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">TensorFlow</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">Scikit-learn</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">Numpy</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h5 class="text-lg font-semibold mb-2">Models</h5>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">Generative Adversarial Networks (GANs)</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">Prediction</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">Optimization</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="education">
+                    <h3 class="text-2xl font-bold text-blue-700 border-b-2 border-blue-200 pb-2 mb-4">EDUCATION</h3>
+                    <div>
+                        <h4 class="text-xl font-semibold">Panyapiwat Institute Management</h4>
+                        <p class="text-md font-medium text-gray-600">(2024 - 2028)</p>
+                        <p class="text-gray-700">Computer engineering and Artificial Intelligence</p>
+                        <p class="text-gray-700">GPA: 3.75</p>
+                    </div>
+                </section>
+
+                <section>
+                    <h3 class="text-2xl font-bold text-blue-700 border-b-2 border-blue-200 pb-2 mb-4">LANGUAGE</h3>
+                    <p class="text-gray-700"><strong>Thai:</strong> Native</p>
+                    <p class="text-gray-700"><strong>English:</strong> </p>
+                </section>
+            </div>
+
+            <div class="md:col-span-2 space-y-8">
+                
+                <section id="about">
+                    <h3 class="text-2xl font-bold text-blue-700 border-b-2 border-blue-200 pb-2 mb-4">ABOUT ME</h3>
+                    <p class="text-base text-gray-700 leading-relaxed">
+                        I am a student from a faculty of computer engineering and artificial intelligence(AI) at Panyapiwat Institute Management. I am interested in AI engineer due to when I was studying, it make me understand deeply about prediction, optimization, and visualization that convince to interest in this career path.
+                        I believe that this career path will improve my skill and knowledge, and it will also improve my problem-solving and team-based project to enrich me in the future path, continually. Furthermore, if I join in AI engineer team, I will use my skill for working on requirement and support the team, however, I believe that when I join the team, I ready to learn and develop my unknown skill and culture.
+                    </p>
+                </section>
+
+                <section id="experience">
+                    <h3 class="text-2xl font-bold text-blue-700 border-b-2 border-blue-200 pb-2 mb-4">EXPERIENCE (EMPLOYMENT HISTORY)</h3>
+                    
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold">AI Engineer / Back-end Dev. (Freelance)</h4>
+                        <p class="text-md font-medium text-gray-600 mb-2">True Hold Pay team | (September 2025 - November 2025)</p>
+                        <ul class="list-disc list-inside space-y-1 text-gray-700">
+                            <li>Joined the True Hold Pay team as a freelance AI Engineer to design and develop an AI Dispute Verification System that analyzed buyer-seller complaints for product verification.</li>
+                            <li>Utilized GANs to generate synthetic product images, enhancing the model's accuracy in detecting product similarity and mismatched details.</li>
+                            <li>Also implemented a continuous learning pipeline for automatic model retraining and built a backend system integrating AI inference for real-time dispute severity classification.</li>
+                            <li>Additionally, I collaborated with the startup team to ensure the system's scalability, fairness, and reliability.</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold">Trainee</h4>
+                        <p class="text-md font-medium text-gray-600 mb-2">CP ALL PUBLIC COMPANY LIMITED (7-Eleven) | (March 2025 - May 2025)</p>
+                        <ul class="list-disc list-inside space-y-1 text-gray-700">
+                            <li>7-Eleven (Trainee) | March 2025 – May 2025</li>
+                            <li>Learned customer service, cash handling, and front-line problem-solving.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section id="project">
+                    <h3 class="text-2xl font-bold text-blue-700 border-b-2 border-blue-200 pb-2 mb-4">PROJECT</h3>
+                    <div class="mb-6">
+                        <h4 class="text-xl font-semibold">Japanese Learning Support Application (Project)</h4>
+                        <ul class="list-disc list-inside space-y-1 text-gray-700">
+                            <li>Developed a comprehensive Japanese language learning application using JavaFX, featuring robust modules for vocabulary acquisition and grammar practice.</li>
+                            <li>Integrated an intelligent chatbot to create an interactive, conversational learning experience, providing real-time assistance and practice opportunities for users.</li>
+                            <li>
+                                Github link: 
+                                <a href="https://github.com/martsai/JapanFlashcardAndAIapi" target="_blank" class="contact-link">
+                                    martsai/JapanFlashcardAndAIapi
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.getElementById('menu-toggle');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            if (menuToggle && mobileMenu) {
+                menuToggle.addEventListener('click', function() {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+
+            const mobileLinks = document.querySelectorAll('#mobile-menu a');
+            mobileLinks.forEach(function(link) {
+                link.addEventListener('click', function() {
+                    if (mobileMenu) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
+
